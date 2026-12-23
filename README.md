@@ -1,67 +1,171 @@
+<!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00FF00&center=true&vCenter=true&width=500&lines=Hello,+I'm+Chinmaya+Mishra!;Welcome+to+My+GitHub+Profile!" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00ff99&height=220&section=header&text=Chinmaya%20Mishra&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%20Architect%20%E2%80%A2%20RPA%20Developer%20%E2%80%A2%20Automation%20Engineer&descAlignY=58&descSize=18" />
 </p>
 
-<h1 align="center">🌟 About Me</h1>
-
-🔭 **Current Role:** AI Architect & RPA Developer. I don't just write code; I design efficiency loops.<br>
-👯 **Looking to Collaborate On:** Intelligent multi-agent systems and full-scale web ecosystem deployments.<br>
-🤝 **Core Focus Elements:** Engineering at the intersection of rigid system logic and fluid custom intelligence.<br>
-🌱 **Active Roadmap Upgrades:** Scaling deep integrations across relational databases and modular backend routing arrays.<br>
-💬 **Expertise Inquiries:** Ask me about Agentic AI frameworks, Intelligent Document Processing (IDP), and business process automation.<br>
-⚡ **Fun Fact:** The first computer mouse was made of wood. Hardware evolves, but core craftsmanship remains.
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/not_chinmaya_/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile) [![Email](https://img.shields.io/badge/Email-bqubeglobal-%23D14836.svg?logo=gmail&logoColor=white)](mailto:chinmaya.mishra@bqubeglobal.com)
-
-# 💻 Tech Stack:
-### 🚀 Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![SQL](https://img.shields.io/badge/sql-%234479A1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🤖 Automation & RPA
-![Power Automate](https://img.shields.io/badge/Power%20Automate-%232560E0.svg?style=for-the-badge&logo=powerautomate&logoColor=white) ![Power Apps](https://img.shields.io/badge/Power%20Apps-%23742774.svg?style=for-the-badge&logo=powerapps&logoColor=white) ![UiPath](https://img.shields.io/badge/UiPath-%23FA4616.svg?style=for-the-badge&logo=uipath&logoColor=white) ![ABBYY](https://img.shields.io/badge/ABBYY-%23D32F2F.svg?style=for-the-badge&logo=abbyy&logoColor=white)
-
-### 🌐 Frameworks, Runtimes & APIs
-![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-%231C3C3C.svg?style=for-the-badge&logo=chainlink&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-%230052CC.svg?style=for-the-badge&logo=api&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-
-### 🛠️ Tools & DevOps
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%2385EA2D?style=for-the-badge&logo=swagger&logoColor=black) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
----
-
-## 🛠️ Selected Projects (2025 Architecture Portfolio)
-
-### 🛸 TMS Orchestrator
-* **Stack:** `Python` | `RPA Systems` | `LLMs` | `Agentic AI`
-* **Description:** Autonomous Travel Management matrix driven by custom prompt engines. Seamlessly orchestrates Darwinbox ledger ingestion, live fare table optimizations, and transactional financial reconciliation pipelines.
-
-### 💳 Finance Autopilot
-* **Stack:** `Power Automate` | `ABBYY Vantage` | `Epicor ERP`
-* **Description:** End-to-end industrial invoicing pipeline. Transforms unstructured documents via ABBYY extraction layers and maps schema outputs directly into enterprise Epicor ERP cores.
-
-### 🧠 Agentic AI Core
-* **Stack:** `LangChain Framework` | `Python Dev` | `Programmatic APIs`
-* **Description:** Scalable processing core running autonomous software blocks. Deploys advanced LangChain reasoning loops to manage fluid API validation structures safely.
-
-### ⛓️ HR Orchestrator
-* **Stack:** `Azure AD` | `Darwinbox Platform` | `Freshservice`
-* **Description:** Identity and provisioning automation grid. Wire-links enterprise identity structures between Azure Active Directory, HR hubs, and core ITIL management systems.
-
----
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=chinmayamishra2001&show_icons=true&theme=gruvbox)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=chinmayamishra2001&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=chinmayamishra2001&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=chinmayamishra2001&theme=gruvbox)
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
-### 🔝 Top Contributed Repo
-![](https://github-readme-activity-graph.vercel.app/graph?username=chinmayamishra2001&theme=react-dark)
-### 😂 Random Dev Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 300px;"/>
-
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=800&color=00FF99&center=true&vCenter=true&multiline=false&width=650&lines=%3E+Building+autonomous+AI+agents+%F0%9F%A4%96;%3E+Turning+invoices+into+ERP+entries+%F0%9F%93%84%E2%86%92%F0%9F%92%BE;%3E+Wiring+HR%2C+IT+%26+Finance+together+%E2%9A%A1;%3E+Resetting+MFA+without+a+helpdesk+%F0%9F%94%90;%3E+Making+bots+do+the+boring+stuff+%F0%9F%9A%80" />
+</p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=chinmayamishra2001&color=7aa2f7&style=flat-square&label=PROFILE+VIEWS" alt="views count" />
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:chinmaya.mishra@bqubeglobal.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://instagram.com/not_chinmaya_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=chinmayamishra2001&color=00ff99&style=for-the-badge&label=VISITORS" />
+</p>
+
+---
+
+<!-- ═══════════════ ABOUT (as code) ═══════════════ -->
+### `$ cat about_me.py`
+
+```python
+class ChinmayaMishra:
+    role       = "AI Architect & RPA Developer"
+    mission    = "Design efficiency loops, not just code"
+    focus      = ["Agentic AI", "Intelligent Document Processing", "Business Process Automation"]
+    building   = ["Multi-agent systems", "Enterprise integrations (ERP · HRMS · ITSM · M365)"]
+    learning   = ["Relational DB scaling", "Modular backend services"]
+    ask_me     = ["LangChain agents", "ABBYY Vantage", "Power Automate", "UiPath", "Microsoft Graph"]
+    fun_fact   = "The first computer mouse was made of wood 🖱️🪵"
+
+    def motto(self):
+        return "Rigid system logic × fluid custom intelligence"
+```
+
+---
+
+<!-- ═══════════════ TECH STACK ═══════════════ -->
+### ⚙️ Tech Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,js,nodejs,postgres,graphql,docker,git,postman,azure,vscode&perline=11" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20Apps-742774?style=flat-square&logo=powerapps&logoColor=white" />
+  <img src="https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white" />
+  <img src="https://img.shields.io/badge/ABBYY%20Vantage-D32F2F?style=flat-square" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-00FF99?style=flat-square&logo=openai&logoColor=black" />
+  <img src="https://img.shields.io/badge/Microsoft%20Graph-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
+</p>
+
+---
+
+<!-- ═══════════════ ARCHITECTURE ═══════════════ -->
+### 🧬 How My Automation Stack Thinks
+
+```mermaid
+flowchart LR
+    A[📄 Documents<br/>Invoices · Forms] -->|IDP| B(ABBYY Vantage)
+    H[👤 HR Events<br/>Darwinbox] --> C
+    T[🎫 Support Tickets<br/>Freshservice] --> C
+    B --> C{{🤖 Agentic AI Core<br/>LangChain + LLMs}}
+    C -->|validate & route| D[⚡ Power Automate / UiPath]
+    D --> E[(💾 Epicor ERP)]
+    D -->|provisioning| F[🔐 Azure AD / Entra ID]
+    D -->|MFA reset via Graph| F
+    D --> G[🎫 Freshservice]
+    style C fill:#00ff99,stroke:#0f2027,color:#000
+```
+
+---
+
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+### 🛠️ Featured Builds
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛸 TMS Orchestrator
+![](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/-Agentic%20AI-00FF99?style=flat-square) ![](https://img.shields.io/badge/-RPA-FA4616?style=flat-square)
+
+Fully automated travel management: ingests Darwinbox requests, optimizes fares with LLM-driven logic and reconciles every transaction with finance.
+
+</td>
+<td width="50%" valign="top">
+
+#### 💳 Finance Autopilot
+![](https://img.shields.io/badge/-Power%20Automate-0066FF?style=flat-square) ![](https://img.shields.io/badge/-ABBYY-D32F2F?style=flat-square) ![](https://img.shields.io/badge/-Epicor%20ERP-0B3D91?style=flat-square)
+
+Invoice pipeline that turns messy PDFs into clean ERP entries: ABBYY extracts the data, rules validate it and Epicor receives it with no manual keying.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧠 Agentic AI Core
+![](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square) ![](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/-APIs-0052CC?style=flat-square)
+
+A reusable agent framework: LangChain reasoning loops that call, validate and guard external APIs safely.
+
+</td>
+<td width="50%" valign="top">
+
+#### ⛓️ HR Orchestrator
+![](https://img.shields.io/badge/-Azure%20AD-0078D4?style=flat-square) ![](https://img.shields.io/badge/-Darwinbox-6C2BD9?style=flat-square) ![](https://img.shields.io/badge/-Freshservice-1EB980?style=flat-square)
+
+Joiner/mover/leaver automation: HR events trigger Azure AD provisioning and ITSM tickets automatically.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔐 M365 MFA Reset Bot
+![](https://img.shields.io/badge/-Power%20Automate-0066FF?style=flat-square) ![](https://img.shields.io/badge/-Microsoft%20Graph-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![](https://img.shields.io/badge/-Entra%20ID-0078D4?style=flat-square) ![](https://img.shields.io/badge/-Freshservice-1EB980?style=flat-square)
+
+Self-service MFA recovery for Microsoft 365. A support ticket triggers identity checks, then the bot clears the user's MFA methods through Microsoft Graph and walks them through re-registration. No helpdesk queue, and every reset is logged for audit.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🚧 Currently Building
+![](https://img.shields.io/badge/-In%20Progress-FFB800?style=flat-square)
+
+Something new is in the works. Watch this space 👀
+
+</td>
+</tr>
+</table>
+
+<sub>🔒 These are enterprise builds, so their code is private. Happy to walk through the architecture.</sub>
+
+---
+
+<!-- ═══════════════ STATS ═══════════════ -->
+### 📊 GitHub Pulse
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chinmayamishra2001&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff99&icon_color=00ff99" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chinmayamishra2001&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff99" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=chinmayamishra2001&theme=tokyonight&hide_border=true&background=0d1117&ring=00ff99&fire=00ff99&currStreakLabel=00ff99" />
+</p>
+
+<details>
+<summary><b>📈 Contribution activity graph</b></summary>
+<br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=chinmayamishra2001&bg_color=0d1117&color=00ff99&line=00ff99&point=ffffff&area=true&hide_border=true" />
+</details>
+
+<!-- ═══════════════ SNAKE ═══════════════ -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chinmayamishra2001/chinmayamishra2001/output/github-snake-dark.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/chinmayamishra2001/chinmayamishra2001/output/github-snake.svg" />
+  </picture>
+</p>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff99,50:203a43,100:0f2027&height=120&section=footer&text=Automate%20everything%20%E2%9A%A1&fontSize=24&fontColor=ffffff&fontAlignY=70" />
 </p>
