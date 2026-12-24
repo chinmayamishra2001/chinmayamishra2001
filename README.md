@@ -4,7 +4,9 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=800&color=00FF99&center=true&vCenter=true&multiline=false&width=650&lines=%3E+Building+autonomous+AI+agents+%F0%9F%A4%96;%3E+Turning+invoices+into+ERP+entries+%F0%9F%93%84%E2%86%92%F0%9F%92%BE;%3E+Wiring+HR%2C+IT+%26+Finance+together+%E2%9A%A1;%3E+Resetting+MFA+without+a+helpdesk+%F0%9F%94%90;%3E+Making+bots+do+the+boring+stuff+%F0%9F%9A%80" />
+  <a href="https://github.com/chinmayamishra2001">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&height=50&lines=Building+autonomous+AI+agents;Turning+invoices+into+ERP+entries;Wiring+HR%2C+IT+%26+Finance+together;Resetting+MFA+without+a+helpdesk;Making+bots+do+the+boring+stuff" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
