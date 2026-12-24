@@ -145,12 +145,21 @@ Something new is in the works. Watch this space 👀
 ### 📊 GitHub Pulse
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chinmayamishra2001&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff99&icon_color=00ff99" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chinmayamishra2001&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff99" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=chinmayamishra2001&theme=tokyonight&hide_border=true&background=0d1117&ring=00ff99&fire=00ff99&currStreakLabel=00ff99" />
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=chinmayamishra2001&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF99&fire=00FF99&currStreakLabel=00FF99" />
 </p>
 
 <details>
