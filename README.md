@@ -158,10 +158,6 @@ Something new is in the works. Watch this space 👀
   <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=chinmayamishra2001&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF99&fire=00FF99&currStreakLabel=00FF99" />
-</p>
-
 <details>
 <summary><b>📈 Contribution activity graph</b></summary>
 <br/>
@@ -170,10 +166,7 @@ Something new is in the works. Watch this space 👀
 
 <!-- ═══════════════ SNAKE ═══════════════ -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg" />
-    <img alt="contribution snake" src="./dist/github-snake.svg" />
-  </picture>
+  <img alt="contribution snake" src="./dist/github-snake-dark.svg" />
 </p>
 
 <!-- ═══════════════ FOOTER ═══════════════ -->
