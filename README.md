@@ -162,8 +162,8 @@ Something new is in the works. Watch this space 👀
 <!-- ═══════════════ SNAKE ═══════════════ -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chinmayamishra2001/chinmayamishra2001/output/github-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/chinmayamishra2001/chinmayamishra2001/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg" />
+    <img alt="contribution snake" src="./dist/github-snake.svg" />
   </picture>
 </p>
 
