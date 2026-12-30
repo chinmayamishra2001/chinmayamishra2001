@@ -85,17 +85,19 @@ flowchart LR
 <td width="50%" valign="top">
 
 #### 🛸 TMS Orchestrator
-![](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/-Agentic%20AI-00FF99?style=flat-square) ![](https://img.shields.io/badge/-RPA-FA4616?style=flat-square)
 
-Fully automated travel management: ingests Darwinbox requests, optimizes fares with LLM-driven logic and reconciles every transaction with finance.
+![Python](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white) ![Agentic AI](https://img.shields.io/badge/-Agentic%20AI-00FF99?style=flat-square) ![RPA](https://img.shields.io/badge/-RPA-FA4616?style=flat-square)
+
+End-to-end travel management automation. Ingests travel requests from Darwinbox, applies LLM-driven logic to optimize fare selection, and reconciles each transaction with finance, connecting HR, travel, and finance in a single workflow.
 
 </td>
 <td width="50%" valign="top">
 
 #### 💳 Finance Autopilot
-![](https://img.shields.io/badge/-Power%20Automate-0066FF?style=flat-square) ![](https://img.shields.io/badge/-ABBYY-D32F2F?style=flat-square) ![](https://img.shields.io/badge/-Epicor%20ERP-0B3D91?style=flat-square)
 
-Invoice pipeline that turns messy PDFs into clean ERP entries: ABBYY extracts the data, rules validate it and Epicor receives it with no manual keying.
+![Power Automate](https://img.shields.io/badge/-Power%20Automate-0066FF?style=flat-square) ![ABBYY](https://img.shields.io/badge/-ABBYY-D32F2F?style=flat-square) ![Epicor ERP](https://img.shields.io/badge/-Epicor%20ERP-0B3D91?style=flat-square)
+
+Intelligent invoice processing pipeline. ABBYY extracts data from unstructured PDF invoices, business rules validate it, and Power Automate posts the approved entries to Epicor ERP, removing manual data entry from the process.
 
 </td>
 </tr>
@@ -103,17 +105,19 @@ Invoice pipeline that turns messy PDFs into clean ERP entries: ABBYY extracts th
 <td width="50%" valign="top">
 
 #### 🧠 Agentic AI Core
-![](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square) ![](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/-APIs-0052CC?style=flat-square)
 
-A reusable agent framework: LangChain reasoning loops that call, validate and guard external APIs safely.
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square) ![Python](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white) ![APIs](https://img.shields.io/badge/-APIs-0052CC?style=flat-square)
+
+Reusable framework for building AI agents. LangChain reasoning loops call external APIs through validation and guardrail layers, providing a consistent, controlled foundation for new enterprise automation use cases.
 
 </td>
 <td width="50%" valign="top">
 
 #### ⛓️ HR Orchestrator
-![](https://img.shields.io/badge/-Azure%20AD-0078D4?style=flat-square) ![](https://img.shields.io/badge/-Darwinbox-6C2BD9?style=flat-square) ![](https://img.shields.io/badge/-Freshservice-1EB980?style=flat-square)
 
-Joiner/mover/leaver automation: HR events trigger Azure AD provisioning and ITSM tickets automatically.
+![Azure AD](https://img.shields.io/badge/-Azure%20AD-0078D4?style=flat-square) ![Darwinbox](https://img.shields.io/badge/-Darwinbox-6C2BD9?style=flat-square) ![Freshservice](https://img.shields.io/badge/-Freshservice-1EB980?style=flat-square)
+
+Joiner, mover, and leaver (JML) lifecycle automation. HR events in Darwinbox trigger Azure AD provisioning and create the corresponding Freshservice tickets, keeping HR, identity, and IT service management aligned.
 
 </td>
 </tr>
@@ -121,34 +125,42 @@ Joiner/mover/leaver automation: HR events trigger Azure AD provisioning and ITSM
 <td width="50%" valign="top">
 
 #### 🔐 M365 MFA Reset Bot
-![](https://img.shields.io/badge/-Power%20Automate-0066FF?style=flat-square) ![](https://img.shields.io/badge/-Microsoft%20Graph-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![](https://img.shields.io/badge/-Entra%20ID-0078D4?style=flat-square) ![](https://img.shields.io/badge/-Freshservice-1EB980?style=flat-square)
 
-Self-service MFA recovery for Microsoft 365. A support ticket triggers identity checks, then the bot clears the user's MFA methods through Microsoft Graph and walks them through re-registration. No helpdesk queue, and every reset is logged for audit.
+![Power Automate](https://img.shields.io/badge/-Power%20Automate-0066FF?style=flat-square) ![Microsoft Graph](https://img.shields.io/badge/-Microsoft%20Graph-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![Entra ID](https://img.shields.io/badge/-Entra%20ID-0078D4?style=flat-square) ![Freshservice](https://img.shields.io/badge/-Freshservice-1EB980?style=flat-square)
+
+Self-service MFA recovery for Microsoft 365. A Freshservice ticket initiates identity verification; the bot then clears the user's registered MFA methods through Microsoft Graph and guides them through re-registration. Every reset is logged for audit, with no wait in a helpdesk queue.
 
 </td>
 <td width="50%" valign="top">
 
-<tr>
-<td colspan="2" valign="top">
-
 #### 🤖 VIRA · Virtual IT & Operations Assistant
-![](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/-Claude-D97757?style=flat-square) ![](https://img.shields.io/badge/-Microsoft%20Teams-6264A7?style=flat-square) ![](https://img.shields.io/badge/-Azure%20AI%20Search-0078D4?style=flat-square) ![](https://img.shields.io/badge/-Microsoft%20Graph-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![](https://img.shields.io/badge/-Freshservice-1EB980?style=flat-square)
 
-An AI assistant for IT support and daily work, in Microsoft Teams and on the web. It raises and tracks Freshservice tickets, searches SharePoint within each user's permissions, handles email and calendar, creates accounts after approval, and turns files into presentations and dashboards.
+![Python](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white) ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square) ![Microsoft Teams](https://img.shields.io/badge/-Microsoft%20Teams-6264A7?style=flat-square) ![Azure AI Search](https://img.shields.io/badge/-Azure%20AI%20Search-0078D4?style=flat-square) ![Microsoft Graph](https://img.shields.io/badge/-Microsoft%20Graph-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![Freshservice](https://img.shields.io/badge/-Freshservice-1EB980?style=flat-square)
+
+Enterprise AI assistant for IT and operations, available in Microsoft Teams and on the web.
+
+- **IT service:** raises and tracks Freshservice tickets
+- **Knowledge:** searches SharePoint within each user's permissions
+- **Productivity:** automates email and calendar tasks via Microsoft Graph
+- **Documents:** processes files with AI to generate presentations and dashboards
+- **Workflows:** runs enterprise processes, including approval-gated account creation
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
 
 #### 🚧 Currently Building
-![](https://img.shields.io/badge/-In%20Progress-FFB800?style=flat-square)
 
-Something new is in the works. Watch this space 👀
+![In Progress](https://img.shields.io/badge/-In%20Progress-FFB800?style=flat-square)
+
+The next build is in active development. Details will be shared here once it is ready to present. Stay tuned 👀
 
 </td>
 </tr>
 </table>
 
-<sub>🔒 These are enterprise builds, so their code is private. Happy to walk through the architecture.</sub>
+<sub>🔒 These are private enterprise projects, so their source code is not publicly available. I am happy to walk through the architecture and design decisions.</sub>
 
 ---
 
