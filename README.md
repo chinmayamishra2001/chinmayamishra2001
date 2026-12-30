@@ -128,6 +128,17 @@ Self-service MFA recovery for Microsoft 365. A support ticket triggers identity 
 </td>
 <td width="50%" valign="top">
 
+<tr>
+<td colspan="2" valign="top">
+
+#### 🤖 VIRA · Virtual IT & Operations Assistant
+![](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/-Claude-D97757?style=flat-square) ![](https://img.shields.io/badge/-Microsoft%20Teams-6264A7?style=flat-square) ![](https://img.shields.io/badge/-Azure%20AI%20Search-0078D4?style=flat-square) ![](https://img.shields.io/badge/-Microsoft%20Graph-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![](https://img.shields.io/badge/-Freshservice-1EB980?style=flat-square)
+
+An AI assistant for IT support and daily work, in Microsoft Teams and on the web. It raises and tracks Freshservice tickets, searches SharePoint within each user's permissions, handles email and calendar, creates accounts after approval, and turns files into presentations and dashboards.
+
+</td>
+</tr>
+
 #### 🚧 Currently Building
 ![](https://img.shields.io/badge/-In%20Progress-FFB800?style=flat-square)
 
